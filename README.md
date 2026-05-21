@@ -219,4 +219,4 @@ When using or referring to this project, please cite our [paper](https://arxiv.o
 ## 🙏 Acknowledgements
 
 We kindly acknowledge funding by the European Union - NextGenerationEU - and the German Federal Ministry for Economic
-Affairs and Energy in the project "Souveräne KI für Europa (SOOFI)" (grant no. 13IPC040H).
+Affairs and Energy in the project "Souveräne KI für Europa (SOOFI)" (grant no. 13IPC040H). Computational resources were provided by the German AI Service Center WestAI and used to conduct the numerical experiments of this work.
